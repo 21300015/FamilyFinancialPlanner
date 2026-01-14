@@ -1,0 +1,291 @@
+================================================================================
+FAMILY FINANCIAL PLANNER - ANDROID APP
+PROJECT SUMMARY & GOALS
+================================================================================
+
+PROJECT OVERVIEW
+----------------
+App Name: Family Financial Planner
+Platform: Android (Native - Kotlin)
+Database: Google Sheets (Cloud-based) + Google Drive (for invoices)
+Target Users: Husband and Wife (Dual-user collaborative system)
+
+Core Concept:
+A collaborative financial tracking app where both spouses can access and view 
+the same financial data from their individual Android devices. The app provides 
+synchronized access to a shared Google Sheets database, allowing real-time 
+financial tracking and transparency.
+
+================================================================================
+KEY FEATURES
+================================================================================
+
+1. DUAL USER SYSTEM
+   - Separate login for Husband and Wife
+   - Both users access the same Google Sheets database
+   - Role-based access with configurable permissions
+
+2. FINANCIAL TRACKING
+   - Income Tracking:
+     * Regular income (Salary, Regular Income)
+     * Non-regular income (One-time, bonuses, gifts, etc.)
+   
+   - Expense Tracking:
+     * Spending types: Monthly, 3-Month, 1-Year, Upcoming Ending Bill, Daily
+     * Category management (Food, Utilities, Entertainment, etc.)
+     * Budget setting and monitoring
+     * Transaction history
+     * Monthly/Yearly summaries
+
+3. UPCOMING BILLS MANAGEMENT
+   - Regular bills tracking (monthly subscriptions, utilities, etc.)
+   - Upcoming spend forecasting
+   - Bill reminders and notifications
+   - Recurring bill management
+
+4. CHILDREN SPENDING TRACKING
+   - Daily spending for children (meals, snacks, minimarket, pocket money)
+   - Monthly regular spending (school fees, diapers, formula milk, etc.)
+   - Per-child expense tracking
+   - Children-specific categories
+   - Monthly budget allocation for children expenses
+
+5. INVOICE/RECEIPT MANAGEMENT
+   - Capture receipt/invoice from camera
+   - Upload PDF documents
+   - Upload image files (JPG, PNG)
+   - Attach invoices to transactions
+   - View and manage uploaded invoices
+   - OCR (Optical Character Recognition) for automatic data extraction
+
+6. NOTIFICATION & REMINDER SYSTEM
+   - Past due bill notifications (overdue bills)
+   - Incoming bill reminders (configurable days before due)
+   - Forecast alerts (financial warnings)
+   - Budget alerts (budget exceeded)
+   - Customizable reminder timing (1, 3, 7 days before due)
+   - Push notifications and in-app notifications
+   - Notification preferences per bill
+   - Notification history and management
+
+7. ENHANCED DASHBOARD
+   - Financial overview with data mining capabilities
+   - Comprehensive reporting and analysis
+   - Forecast of upcoming bills
+   - Financial situation forecast
+   - Interactive charts and visualizations
+   - Children spending summary
+
+8. AI ANALYSIS FOR FINANCIAL SITUATION
+   - Intelligent spending pattern analysis
+   - Personalized financial insights and recommendations
+   - Anomaly detection (unusual spending patterns)
+   - Budget optimization suggestions
+   - Financial health score calculation
+   - Predictive analytics for future expenses
+   - Smart categorization of transactions
+   - Spending trend predictions
+
+================================================================================
+TECH STACK
+================================================================================
+
+Core Technologies:
+- Language: Kotlin
+- Framework: Android SDK (API Level 24+)
+- Architecture: MVVM (Model-View-ViewModel)
+- UI: Jetpack Compose or XML Layouts
+- Dependency Injection: Hilt
+- Async Operations: Coroutines + Flow
+
+Key Libraries:
+- Google Sheets API v4
+- Google Drive API (for invoice storage)
+- Google Sign-In API
+- Room Database (offline caching)
+- CameraX (camera functionality)
+- ML Kit Text Recognition (OCR)
+- Retrofit + OkHttp (networking)
+- MPAndroidChart (charts)
+- TensorFlow Lite / Cloud AI APIs (AI analysis)
+
+================================================================================
+DATABASE STRUCTURE (Google Sheets)
+================================================================================
+
+Sheet 1: Users
+Sheet 2: Transactions (with IncomeType, SpendingType, IsChildrenExpense, InvoiceID)
+Sheet 3: Categories (with IsChildrenCategory flag)
+Sheet 4: Budgets
+Sheet 5: Recurring Bills
+Sheet 6: Upcoming Spend Forecast
+Sheet 7: Children (profiles)
+Sheet 8: Children Monthly Budget
+Sheet 9: Invoices/Receipts (metadata)
+Sheet 10: Notifications/Reminders
+Sheet 11: Settings
+
+Storage:
+- Google Sheets: Transactional data, metadata
+- Google Drive: Invoice/receipt files, thumbnails
+
+================================================================================
+MAIN SCREENS
+================================================================================
+
+1. Splash Screen
+2. Login Screen (Google Sign-In)
+3. Enhanced Dashboard (Data Mining, Reporting, Analysis, Forecast)
+4. Transactions List
+5. Add/Edit Transaction (with invoice upload)
+6. Categories Management
+7. Reports & Analytics
+8. Upcoming Bills & Recurring Bills
+9. Upcoming Spend Forecast
+10. AI Analysis Screen
+11. Children Management
+12. Children Spending Screen
+13. Invoice/Receipt Management
+14. Notification Center
+15. Settings
+
+================================================================================
+IMPLEMENTATION TIMELINE (12 Weeks)
+================================================================================
+
+Phase 1: Foundation (Week 1-2)
+- Project setup, Google Cloud configuration
+- Authentication, basic UI structure
+
+Phase 2: Core Features (Week 3-4)
+- Google Sheets API integration
+- Transaction CRUD operations
+- Children management
+- Recurring bills
+- Invoice upload system
+- Forecast logic
+
+Phase 3: UI Development (Week 5-6)
+- All main screens
+- Navigation
+- Forms and interactions
+
+Phase 4: Advanced Features (Week 7-8)
+- Charts and visualizations
+- Comprehensive reports
+- OCR functionality
+- AI Analysis integration
+- Budget tracking
+
+Phase 5: Testing & Polish (Week 9-10)
+- Unit tests, integration tests
+- UI/UX testing
+- Performance optimization
+- Bug fixes
+- Security audit
+
+Phase 6: Deployment (Week 11-12)
+- Beta testing
+- Google Play Store preparation
+- App signing and release
+- Launch and monitoring
+
+================================================================================
+PROJECT GOALS
+================================================================================
+
+PRIMARY GOALS:
+1. Enable collaborative financial tracking for couples
+2. Provide real-time synchronization via Google Sheets
+3. Support comprehensive expense and income tracking
+4. Offer intelligent financial insights through AI analysis
+5. Simplify invoice/receipt management
+6. Track children expenses separately
+7. Forecast financial situation and upcoming bills
+
+SUCCESS METRICS:
+- App launch time < 2 seconds
+- Sync time < 5 seconds
+- 99% sync success rate
+- Zero data loss
+- Smooth user experience (60 FPS)
+- Intuitive navigation
+- Clear financial insights
+
+TARGET FEATURES:
+✓ Dual-user system with shared database
+✓ Income/Expense tracking with multiple types
+✓ Children spending tracking (daily & monthly)
+✓ Recurring bills management
+✓ Upcoming spend forecasting
+✓ Invoice/receipt capture and storage
+✓ OCR for automatic data extraction
+✓ AI-powered financial analysis
+✓ Comprehensive reporting and analytics
+✓ Budget tracking and monitoring
+
+================================================================================
+KEY DIFFERENTIATORS
+================================================================================
+
+1. Google Sheets Integration: Uses familiar spreadsheet interface as database
+2. Dual-User Collaboration: Both spouses can access same data simultaneously
+3. Children Expense Tracking: Dedicated tracking for children daily and monthly expenses
+4. Invoice Management: Camera capture, PDF upload, OCR extraction
+5. AI Analysis: Intelligent insights and recommendations
+6. Forecasting: Predicts financial situation based on upcoming bills
+7. Offline Support: Works offline with sync when online
+
+================================================================================
+FUTURE ENHANCEMENTS
+================================================================================
+
+- Multi-currency support
+- Recurring transactions
+- Bill reminders
+- Financial goals tracking
+- Receipt scanning (OCR) - Enhanced
+- Bank account integration
+- Family member accounts (kids)
+- Dark mode
+- Widget for home screen
+- Backup to Google Drive
+- Recurring invoice reminders
+
+================================================================================
+TECHNICAL REQUIREMENTS
+================================================================================
+
+Minimum Android Version: API Level 24 (Android 7.0)
+Recommended: API Level 28+ (Android 9.0+)
+
+Required Permissions:
+- Internet (for API calls)
+- Camera (for invoice capture)
+- Storage (for file uploads)
+- Google Sign-In (for authentication)
+
+Google APIs Required:
+- Google Sheets API v4
+- Google Drive API
+- Google Sign-In API
+- Google Cloud Vision API (optional, for OCR)
+
+================================================================================
+SECURITY CONSIDERATIONS
+================================================================================
+
+- OAuth 2.0 authentication
+- Encrypted local data storage
+- HTTPS for all API calls
+- Secure credential management
+- Access control and permissions
+- Rate limiting
+- Security event logging
+
+================================================================================
+END OF SUMMARY
+================================================================================
+
+For detailed implementation plan, see: PROJECT_PLAN.md
+

@@ -1,0 +1,14 @@
+# Google Sheets API Configuration
+# Copy this file to local.properties and fill in your values
+# DO NOT commit local.properties to version control
+
+# Google Sheets
+GOOGLE_SHEETS_SPREADSHEET_ID=your_sheet_id_here
+
+# Google Drive
+GOOGLE_DRIVE_FOLDER_ID=your_drive_folder_id_here
+
+# OAuth Credentials (Optional - can be configured in code)
+GOOGLE_CLIENT_ID=your_client_id_here
+GOOGLE_CLIENT_SECRET=your_client_secret_here
+

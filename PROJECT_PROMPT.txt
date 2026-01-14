@@ -1,0 +1,154 @@
+================================================================================
+FAMILY FINANCIAL PLANNER - PROJECT PROMPT
+Use this prompt to brief developers, AI assistants, or stakeholders
+================================================================================
+
+PROJECT BRIEF
+-------------
+Build an Android app called "Family Financial Planner" that allows a husband and 
+wife to collaboratively track their family finances using Google Sheets as the 
+database backend.
+
+CORE REQUIREMENTS
+-----------------
+
+1. DUAL-USER SYSTEM
+   - Both husband and wife can log in separately
+   - Both access the same Google Sheets database
+   - Real-time synchronization between devices
+
+2. FINANCIAL TRACKING
+   - Track income: Regular (salary) and Non-regular (bonuses, gifts)
+   - Track expenses with spending types: Monthly, 3-Month, 1-Year, Daily, 
+     Upcoming Ending Bill
+   - Support multiple categories (Food, Utilities, School, etc.)
+   - Budget setting and monitoring
+
+3. CHILDREN EXPENSE TRACKING
+   - Track daily spending for children (meals, snacks, pocket money)
+   - Track monthly regular spending (school fees, diapers, formula milk)
+   - Per-child expense tracking
+   - Children budget management
+
+4. RECURRING BILLS & FORECASTING
+   - Manage recurring bills (subscriptions, utilities, loans)
+   - Forecast upcoming bills and expenses
+   - Financial situation forecast based on upcoming bills
+   - Bill reminders
+
+5. INVOICE/RECEIPT MANAGEMENT
+   - Capture receipts from camera
+   - Upload PDF and image files
+   - Attach invoices to transactions
+   - OCR for automatic data extraction (optional)
+   - Store in Google Drive
+
+6. NOTIFICATION & REMINDER SYSTEM
+   - Past due bill notifications
+   - Incoming bill reminders (configurable)
+   - Forecast alerts
+   - Budget alerts
+   - Push and in-app notifications
+
+7. DASHBOARD & ANALYTICS
+   - Financial overview with data mining
+   - Comprehensive reports
+   - Charts and visualizations
+   - AI-powered financial insights
+   - Spending pattern analysis
+
+TECH STACK
+----------
+- Language: Kotlin
+- Architecture: MVVM
+- Database: Google Sheets API + Room (offline cache)
+- Storage: Google Drive API (for invoices)
+- UI: Jetpack Compose or XML
+- Libraries: CameraX, ML Kit (OCR), Retrofit, Hilt, Coroutines
+
+DATABASE STRUCTURE (Google Sheets)
+----------------------------------
+11 Sheets:
+1. Users
+2. Transactions (with IncomeType, SpendingType, IsChildrenExpense, InvoiceID)
+3. Categories
+4. Budgets
+5. Recurring Bills
+6. Upcoming Spend Forecast
+7. Children (profiles)
+8. Children Monthly Budget
+9. Invoices/Receipts
+10. Notifications/Reminders
+11. Settings
+
+MAIN SCREENS (14 screens)
+-------------------------
+1. Splash
+2. Login
+3. Dashboard (enhanced with data mining, reports, forecast)
+4. Transactions List
+5. Add/Edit Transaction (with invoice upload)
+6. Categories Management
+7. Reports & Analytics
+8. Upcoming Bills
+9. Upcoming Spend Forecast
+10. AI Analysis
+11. Children Management
+12. Children Spending
+13. Invoice/Receipt Management
+14. Notification Center
+15. Settings
+
+KEY FEATURES TO IMPLEMENT
+-------------------------
+✓ Google Sign-In authentication
+✓ Google Sheets API integration (read/write)
+✓ Google Drive API (invoice storage)
+✓ Camera capture (CameraX)
+✓ File picker (PDF, images)
+✓ OCR processing (ML Kit)
+✓ Offline support with Room database
+✓ Real-time sync mechanism
+✓ Data mining and analysis
+✓ AI-powered insights
+✓ Forecast calculations
+✓ Budget tracking
+✓ Notification system (WorkManager)
+
+IMPLEMENTATION PHASES (12 weeks)
+--------------------------------
+Phase 1 (Weeks 1-2): Foundation - Setup, auth, basic UI
+Phase 2 (Weeks 3-4): Core features - API integration, CRUD operations
+Phase 3 (Weeks 5-6): UI Development - All screens, navigation
+Phase 4 (Weeks 7-8): Advanced - Charts, OCR, AI analysis
+Phase 5 (Weeks 9-10): Testing & Polish
+Phase 6 (Weeks 11-12): Deployment
+
+SUCCESS CRITERIA
+----------------
+- App launch < 2 seconds
+- Sync time < 5 seconds
+- 99% sync success rate
+- Zero data loss
+- Smooth 60 FPS performance
+- Intuitive user experience
+
+GOALS
+-----
+1. Enable collaborative financial tracking for couples
+2. Real-time synchronization via Google Sheets
+3. Comprehensive expense/income tracking
+4. Intelligent financial insights (AI)
+5. Simplified invoice management
+6. Children expense tracking
+7. Financial forecasting
+
+================================================================================
+USE THIS PROMPT FOR:
+- Briefing new developers
+- AI assistant conversations
+- Project kickoff meetings
+- Stakeholder presentations
+- Technical documentation
+================================================================================
+
